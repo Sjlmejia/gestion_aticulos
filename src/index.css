@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --color-brand-blue: #0047ba;
+  --color-brand-orange: #ff6b35;
+  --color-brand-green: #00a884;
+  --color-text-primary: #1e293b;
+  --color-text-secondary: #475569;
+  --color-text-tertiary: #64748b;
+  --color-border-default: #e2e8f0;
+  --color-bg-base: #ffffff;
+  --color-bg-muted: #f8fafc;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  background: var(--color-bg-base);
+  color: var(--color-text-primary);
+}
